@@ -1,0 +1,35 @@
+PROMPT VIDEO ANIMASI 2D LAKUTEA — KARAKTER KONSISTEN
+
+Referensi:
+@Image1 = foto interior Lakutea.
+@Image2 = logo resmi Lakutea.
+@Image3 = lembar referensi karakter 2D.
+
+Gaya visual: animasi 2D sederhana, flat illustration, garis bersih,
+warna hangat cokelat, krem, bata merah, dan hijau lembut. Hindari 3D.
+
+KARAKTER UTAMA:
+Gunakan perempuan yang sama persis dari @Image3 di seluruh video:
+wajah ramah, rambut cokelat disanggul, kaus krem, apron cokelat,
+proporsi tubuh dan palet warna yang sama. Ia adalah barista/host utama Lakutea.
+
+KARAKTER PENDUKUNG:
+- Pelanggan perempuan berambut panjang.
+- Pelanggan laki-laki berambut pendek.
+- Beberapa pelanggan tambahan sebagai figuran.
+Jika karakter muncul kembali, pertahankan wajah, rambut, pakaian, bentuk tubuh,
+dan warnanya. Jangan mendesain ulang karakter di adegan berikutnya.
+
+LOKASI:
+Gunakan @Image1 sebagai inspirasi interior bata merah, perapian, kayu,
+radio/TV vintage, dan dekorasi. Buat variasi sudut interior, area duduk,
+area penyajian, dan area outdoor yang masih terasa satu identitas kafe.
+
+LOGO:
+Gunakan @Image2 sebagai logo resmi. Pertahankan utuh dan persis:
+"LAKUTEA CAFE", tulisan skrip "Lakutea", dan "ESTD 2019".
+Jangan mengetik ulang atau menggambar ulang logo. Untuk hasil paling tajam,
+tambahkan PNG asli sebagai overlay pada tahap editing akhir.
+
+Animasi sederhana, ekspresi ramah, gerakan lembut, transisi ringan,
+komposisi tidak ramai. Jangan mengubah karakter utama atau logo.
